@@ -1,10 +1,6 @@
 # FARAH_SULAYEH
-# Hi, I'm [FARAH_SULAYEH] 👋
+# Hi, I'm Farah 👋
 
-Data analysis trainee working at a city health directorate.
+I'm a data analysis trainee, currently learning Excel.
 
-## Currently learning
-- Excel: data cleaning, formulas, pivot tables
-
-## Projects
-- Clinic Visits Data Cleaning (in progress)
+I'll be adding my practice projects here as I complete them.
