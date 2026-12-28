@@ -1,6 +1,14 @@
 # FARAH_SULAYEH
-# Hi, I'm Farah 👋
+# Hi, I'm Farah Sulayeh 👋
 
-I'm a data analysis trainee, currently learning Excel.
+## About me
+I'm a data analysis trainee.
 
-I'll be adding my practice projects here as I complete them.
+## Currently learning
+- **Excel**
+- **SQL**
+- **Power BI**
+- **Tableau**
+
+## Projects
+Coming soon. I'll add my practice projects here as I build my skills.
